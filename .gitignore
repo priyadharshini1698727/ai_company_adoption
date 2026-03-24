@@ -1,0 +1,6 @@
+# Excel temporary files
+~$*.xlsx
+*.xlsm
+.DS_Store
+.env
+node_modules/
